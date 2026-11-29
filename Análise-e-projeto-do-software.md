@@ -1,0 +1,34 @@
+# Análise e Projeto do Software
+
+## 1. Projeto Arquitetural
+
+O **MovieMatch** adota uma arquitetura **Cliente-Servidor desacoplada** organizada em um *monorepo* (`apps/www` e `apps/api`), orquestrada via **Docker Compose**. A separação entre interface e regras de negócio permite evolução independente das camadas, facilidade de testes automatizados e padronização do ambiente de execução.
+
+* **Camada de Apresentação (`apps/www`):** Aplicação web desenvolvida em **Next.js (React + TypeScript)**, responsável pela renderização das páginas, gerenciamento de estado de interface, validação inicial de formulários e comunicação com a API REST.
+* **Camada de Aplicação / API (`apps/api`):** Serviço RESTful construído em **NestJS (Node.js + TypeScript)** com arquitetura modular baseada em domínios, validação de contratos via **Zod** (`ZodValidationPipe`) e autenticação stateless via **JWT**.
+* **Camada de Persistência (`db`):** Banco de dados relacional **PostgreSQL 17**, acessado através do ORM **Prisma** com controle de evolução de esquema por meio de *migrations*.
+* **Integrações Externas e Auxiliares:**
+  * **TMDB API (The Movie Database):** Fonte externa consumida pelo cliente HTTP dedicado (`TmdbClient`) para consulta de catálogos, detalhes de filmes, elencos e estúdios.
+  * **Servidor SMTP / Mailpit:** Serviço de envio de e-mails transacionais (verificação de conta e notificações) via **Nodemailer**.
+
+### Diagrama de Arquitetura e Implantação (Docker)
+
+```mermaid
+flowchart LR
+    User(["Usuário (Navegador)"])
+
+    subgraph Docker["Ambiente Orquestrado (Docker Compose)"]
+        WWW["Frontend Web<br/>Next.js (apps/www)<br/>Porta: 3000"]
+        API["Backend API REST<br/>NestJS (apps/api)<br/>Porta: 3001"]
+        DB[("PostgreSQL 17<br/>(db)<br/>Porta: 5432")]
+        SMTP["Mailpit (SMTP / Web)<br/>Portas: 1025 / 8025"]
+    end
+
+    TMDB(("TMDB API<br/>(Serviço Externo)"))
+
+    User <-->|"HTTP / HTTPS"| WWW
+    WWW <-->|"REST API (JSON + JWT)"| API
+    API <-->|"Prisma ORM (TCP)"| DB
+    API -->|"SMTP (Nodemailer)"| SMTP
+    API <-->|"HTTPS (Bearer Token)"| TMDB
+
