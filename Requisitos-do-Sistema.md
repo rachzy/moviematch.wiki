@@ -32,7 +32,7 @@ Abaixo estão listadas as 12 histórias de usuário planejadas para o projeto, s
 ### Épico: Experiência de Usuário (`SCRUM-26`)
 | ID | História de Usuário | Descrição / Objetivo | Status de Entrega |
 | :--- | :--- | :--- | :--- |
-| **SCRUM-27** | Conectar com uma pessoa compatível | Permitir a interação/conexão entre usuários que possuem alta afinidade cinematográfica. | Nã entregue |
+| **SCRUM-27** | Conectar com uma pessoa compatível | Permitir a interação/conexão entre usuários que possuem alta afinidade cinematográfica. | Não entregue |
 | **SCRUM-20** | Alterar dados do perfil | Permitir que o usuário edite suas informações pessoais e preferências cadastradas. | Entregue |
 | **SCRUM-22** | Receber atualizações de novos lançamentos | Notificar ou exibir ao usuário os filmes recém-adicionados ou lançados recentemente. | Entregue |
 
