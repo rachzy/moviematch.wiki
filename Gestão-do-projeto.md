@@ -98,13 +98,16 @@ Abaixo estão consolidados os principais indicadores e marcos temporais do proje
 
 ### Backlog Inicial
 O *Product Backlog* inicial foi estruturado durante o Workshop de Requisitos e o início da Sprint 1, contemplando 12 histórias de usuário distribuídas em 4 épicos principais (*Sistema de Autenticação*, *Catálogo de Filmes*, *Sistema de Avaliações* e *Experiência de Usuário*), além do épico técnico de *Infraestrutura*.
-
-> **[Arraste aqui o print do Backlog Inicial / Linha do Tempo no Jira]**
+<p align="center">
+  <img alt="backlog inicial" src= "https://github.com/user-attachments/assets/1c63d262-313a-4bbc-a341-573bedb3a720"  width="1150">
+  <br>
+  <em>Figura 5 – Backlog inicial.</em>
+</p>
 
 ### Backlog Final e Análise de Execução
 
 <p align="center">
-  <img alt="backlog final-provisorio" src="https://github.com/user-attachments/assets/77199bf7-7343-4f02-8c46-f9742be7063c" width="950">
+  <img alt="backlog final-provisorio" src="https://github.com/user-attachments/assets/77199bf7-7343-4f02-8c46-f9742be7063c" width="1050">
   <br>
   <em>Figura 6 – Backlog final.</em>
 </p>
