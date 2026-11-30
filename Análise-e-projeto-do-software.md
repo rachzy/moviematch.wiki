@@ -9,7 +9,8 @@ O **MovieMatch** adota uma arquitetura **Cliente-Servidor desacoplada** organiza
 * **Camada de Persistência (`db`):** Banco de dados relacional **PostgreSQL 17**, acessado através do ORM **Prisma** com controle de evolução de esquema por meio de *migrations*.
 * **Integrações Externas e Auxiliares:**
   * **TMDB API (The Movie Database):** Fonte externa consumida pelo cliente HTTP dedicado (`TmdbClient`) para consulta de catálogos, detalhes de filmes, elencos e estúdios.
-  * **Servidor SMTP / Mailpit:** Serviço de envio de e-mails transacionais (verificação de conta e notificações) via **Nodemailer**. O Servidor SMTP: em desenvolvimento, o Mailpit captura os e-mails; em produção, é usado um servidor SMTP real.
+  * **Servidor SMTP:** serviço de envio de e-mails transacionais (verificação de conta e notificações) via Nodemailer. Em desenvolvimento, o Mailpit captura os e-mails; em produção, é usado um servidor SMTP real.
+
 
 ### Diagrama de Arquitetura e Implantação (Docker)
 
