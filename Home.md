@@ -30,7 +30,6 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 
 ---
 
-## Telas do Sistema
 
 ## Telas do Sistema
 
