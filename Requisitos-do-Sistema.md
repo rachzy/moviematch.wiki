@@ -18,7 +18,7 @@ Abaixo estão listadas as 12 histórias de usuário planejadas para o projeto, s
 | ID | História de Usuário | Descrição / Objetivo | Status de Entrega |
 | :--- | :--- | :--- | :--- |
 | **SCRUM-13** | Buscar um filme por nome, ator ou diretor | Permitir que o usuário pesquise obras específicas no catálogo utilizando palavras-chave. | Entregue |
-| **SCRUM-16** | Receber sugestões das pessoas que têm gostos parecidos | Exibir recomendações de filmes baseadas na compatibilidade de avaliações com outros usuários. | Entregue |
+| **SCRUM-16** | Receber sugestões das pessoas que têm gostos parecidos | Exibir recomendações de filmes baseadas na compatibilidade de avaliações com outros usuários. | Não entregue |
 | **SCRUM-17** | Filtrar filmes produzidos por um mesmo diretor/estúdio | Facilitar a descoberta de obras filtrando o catálogo por direção ou produção específica. | Entregue |
 | **SCRUM-18** | Filtrar estrelados por um mesmo ator | Permitir que o usuário liste todos os filmes disponíveis no catálogo que contam com determinado ator/atriz. | Entregue |
 
@@ -32,7 +32,7 @@ Abaixo estão listadas as 12 histórias de usuário planejadas para o projeto, s
 ### Épico: Experiência de Usuário (`SCRUM-26`)
 | ID | História de Usuário | Descrição / Objetivo | Status de Entrega |
 | :--- | :--- | :--- | :--- |
-| **SCRUM-27** | Conectar com uma pessoa compatível | Permitir a interação/conexão entre usuários que possuem alta afinidade cinematográfica. | Entregue |
+| **SCRUM-27** | Conectar com uma pessoa compatível | Permitir a interação/conexão entre usuários que possuem alta afinidade cinematográfica. | Nã entregue |
 | **SCRUM-20** | Alterar dados do perfil | Permitir que o usuário edite suas informações pessoais e preferências cadastradas. | Entregue |
 | **SCRUM-22** | Receber atualizações de novos lançamentos | Notificar ou exibir ao usuário os filmes recém-adicionados ou lançados recentemente. | Entregue |
 
