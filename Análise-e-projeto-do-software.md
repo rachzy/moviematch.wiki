@@ -32,3 +32,7 @@ flowchart LR
     API -->|"SMTP (Nodemailer)"| SMTP
     API <-->|"HTTPS (Bearer Token)"| TMDB
 
+```
+## 2. Projeto de Componentes
+O sistema foi dividido em módulos coesos tanto no front-end (apps/www) quanto no back-end (apps/api), seguindo a organização por domínio de negócio (Feature-Sliced / Domain Modules).
+### 2.1. Diagrama de Pacotes (Organização Lógica)
