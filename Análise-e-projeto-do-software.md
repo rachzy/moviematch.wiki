@@ -86,3 +86,49 @@ flowchart LR
 
 2. **Backend:** o `AppModule` é o módulo raiz da aplicação e compõe os módulos de domínio (`PrismaModule`, `AuthModule`, `MoviesModule`, `RatingsModule`, `AffinityModule` e `ProfileModule`), seguindo o padrão de módulos do NestJS. Cada pacote representa um domínio de negócio e segue uma organização em camadas (por exemplo, no pacote `users`: controller, service, repository, entity e schemas de validação com Zod).
 O pacote `auth` utiliza os pacotes `users` e `mail` para cadastrar e verificar usuários e disponibiliza o `JwtAuthGuard` para proteger as rotas dos demais pacotes. O pacote `ratings` guarda as avaliações, e dele dependem `affinity` (cálculo dos matches) e `notifications` (recomendação de lançamentos por gênero, consultados via `movies`). Apenas `movies` e `mail` se comunicam com serviços externos (TMDB e SMTP), o que isola essas integrações do restante do sistema.
+
+### 2.2. Modelo de Dados
+
+O banco de dados relacional (PostgreSQL 17) é acessado pelo Prisma ORM e armazena apenas duas entidades: `User` e `Rating`. Os dados dos filmes não são duplicados no banco: cada avaliação guarda somente o `movieId` do TMDB, e as informações do catálogo (título, pôster, elenco, gêneros) são consultadas na API externa sob demanda.
+
+```mermaid
+erDiagram
+    USER ||--o{ RATING : "faz"
+    USER {
+        string id PK
+        string email UK
+        string username UK
+        string nickname
+        string avatarUrl
+        string pronouns
+        string passwordHash
+        datetime emailVerifiedAt
+        string verificationToken UK
+        datetime tokenExpiresAt
+        string verificationCode
+        int codeAttempts
+        datetime verificationSentAt
+        datetime createdAt
+        datetime updatedAt
+    }
+    RATING {
+        string id PK
+        string userId FK
+        int movieId "ID do filme no TMDB"
+        int value "nota em estrelas"
+        string comment
+        datetime createdAt
+        datetime updatedAt
+    }
+```
+
+* **Entidade `User`:** representa o usuário cadastrado. O `email` e o `username` são únicos. A senha é guardada apenas como hash (`passwordHash`). Os campos `emailVerifiedAt`, `verificationToken`, `tokenExpiresAt`, `verificationCode`, `codeAttempts` e `verificationSentAt` controlam a verificação de e-mail no cadastro. Os campos `nickname`, `avatarUrl` e `pronouns` são opcionais e fazem parte do perfil.
+
+* **Entidade `Rating`:** representa a avaliação de um filme feita por um usuário, com a nota em estrelas (`value`) e um comentário opcional.
+
+**Decisões de projeto no modelo:**
+
+*  `@@unique([userId, movieId])`: garante uma única avaliação por filme para cada usuário. Para mudar a nota, o usuário edita a avaliação existente.
+*  `onDelete: Cascade`: ao excluir um usuário, todas as suas avaliações são removidas automaticamente, mantendo a integridade dos dados.
+*  `@@index([movieId])`: acelera a busca de todos os usuários que avaliaram um mesmo filme, operação central no cálculo de afinidade.
+*  Não existe tabela de conexões: os matches são calculados a partir das avaliações pelo pacote `affinity`.
