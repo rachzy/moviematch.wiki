@@ -36,3 +36,53 @@ flowchart LR
 ## 2. Projeto de Componentes
 O sistema foi dividido em módulos coesos tanto no front-end (apps/www) quanto no back-end (apps/api), seguindo a organização por domínio de negócio (Feature-Sliced / Domain Modules).
 ### 2.1. Diagrama de Pacotes (Organização Lógica)
+
+```mermaid
+flowchart LR
+    subgraph WWW ["Frontend (apps/www - Next.js App Router)"]
+        direction TB
+        PUB["Rotas públicas<br/>/ (login), register, verify-email"]
+        PRIV["Rotas protegidas (private)<br/>busca, avaliações, histórico,<br/>matches, perfil, lançamentos"]
+        UI["Componentes de UI<br/>(design system + Storybook)"]
+        PUB --> UI
+        PRIV --> UI
+    end
+
+    subgraph API ["Backend (apps/api - NestJS)"]
+        direction TB
+        AUTH["auth<br/>cadastro, login, JWT, /auth/me"]
+        USERS["users<br/>perfil do usuário"]
+        MOVIES["movies<br/>busca, filtros, detalhes (TMDB)"]
+        RATINGS["ratings<br/>avaliar, editar, apagar, histórico"]
+        AFF["affinity<br/>afinidade e matches"]
+        NOTIF["notifications<br/>lançamentos por gênero"]
+        MAIL["mail<br/>e-mails transacionais"]
+        COMMON["common<br/>pipes, guards e utilitários"]
+        PRISMA["prisma<br/>PrismaService e migrations"]
+
+        AUTH --> USERS
+        AUTH --> MAIL
+        AUTH --> COMMON
+        RATINGS --> AUTH
+        USERS --> AUTH
+        AFF --> RATINGS
+        AFF --> AUTH
+        NOTIF --> RATINGS
+        NOTIF --> MOVIES
+        NOTIF --> AUTH
+        MOVIES --> AUTH
+        USERS --> PRISMA
+        RATINGS --> PRISMA
+        AFF --> PRISMA
+    end
+
+    DB[("PostgreSQL 17")]
+    TMDB(["TMDB API"])
+    SMTP(["Servidor SMTP / Mailpit"])
+
+    PUB -- "REST (JSON)" --> AUTH
+    PRIV -- "REST (JSON + JWT)" --> API
+    PRISMA -- "Prisma ORM (TCP)" --> DB
+    MOVIES -- "HTTPS (Bearer Token)" --> TMDB
+    MAIL -- "SMTP (Nodemailer)" --> SMTP
+```
