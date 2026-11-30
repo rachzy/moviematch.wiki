@@ -32,4 +32,78 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 
 ## Telas do Sistema
 
-> **[COLOCAR A FOTO DOS PRINTS AQUI DEPOIS]**
+## Telas do Sistema
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/c28f93fe-16d2-47b3-9a65-56a965ca2622" width="800" alt="Tela de login">
+  <br>
+  <em>Figura 2 - Tela de login</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/67bc4090-3ffb-4688-b5b2-f127080dec52" width="800" alt="Tela de cadastro">
+  <br>
+  <em>Figura 3 - Tela de cadastro</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/53d609e0-7123-4354-a546-db0f888d073e" width="800" alt="Busca de filmes">
+  <br>
+  <em>Figura 4 - Busca de filmes por nome, ator ou diretor</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/57946e79-45b0-4adc-b617-203dcf82ad20" width="800" alt="Resultado da busca de filmes">
+  <br>
+  <em>Figura 5 - Resultado da busca de filmes</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/50725e7b-081c-45b8-add2-e33e93fe7cfe" width="800" alt="Avaliação de um filme com estrelas">
+  <br>
+  <em>Figura 6 - Avaliação de um filme com estrelas</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/fac6b1cd-a01d-402a-bcba-63c8ae4fe1fb" width="800" alt="Histórico de avaliações">
+  <br>
+  <em>Figura 7 - Histórico de avaliações</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/2b615c7c-39fc-4531-b1ce-efa50e66b9e4" width="800" alt="Sugestões de pessoas com gostos parecidos">
+  <br>
+  <em>Figura 8 - Sugestões de pessoas com gostos parecidos</em>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a38eab6a-08a5-4b48-b532-791a9dd453bd" width="800" alt="Tela de perfil">
+  <br>
+  <em>Figura 9 - Tela de perfil</em>
+</div>
+
+<br>
+
+### Versão mobile
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/225e1e8e-1e09-46bd-80de-20ec363322f9" width="280" alt="Versão mobile - tela 1">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/8809e6f0-50f8-4c0d-973b-881db9b6a6bc" width="280" alt="Versão mobile - tela 2">
+  <br>
+  <em>Figuras 10 e 11 - Versão mobile</em>
+</div>
