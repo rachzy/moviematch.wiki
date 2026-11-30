@@ -53,7 +53,7 @@ flowchart LR
     subgraph API ["Backend (apps/api - NestJS)"]
         direction TB
         AUTH["auth<br/>cadastro, login, JWT, /auth/me"]
-        USERS["users<br/>users e profile (perfil)"]
+        USERS["users<br/>UsersModule e ProfileModule (perfil)"]
         MOVIES["movies<br/>busca, filtros, detalhes"]
         RATINGS["ratings<br/>avaliar, editar, apagar, histórico"]
         AFF["affinity<br/>afinidade e matches"]
@@ -82,5 +82,6 @@ flowchart LR
     MAIL -- "SMTP (Nodemailer)" --> SMTP
 ```
 
-1. **Frontend**: segue o App Router do Next.js: as rotas públicas (login, cadastro e verificação de e-mail) ficam separadas das rotas protegidas, agrupadas em (private) (busca, página do filme, histórico, matches e perfil). A lógica de cada funcionalidade fica em features, e os elementos reutilizáveis, em shared.
-2. **Backend**: cada pacote representa um domínio de negócio e segue uma organização em camadas (por exemplo, no pacote users: controller, service, repository, entity e schemas de validação com Zod). O pacote auth depende de users e mail para cadastrar e verificar usuários e disponibiliza o JwtAuthGuard para proteger as rotas dos demais pacotes. O pacote ratings guarda as avaliações, e dele dependem affinity (cálculo dos matches) e notifications (recomendação de lançamentos por gênero, consultados via movies). Apenas movies e mail se comunicam com serviços externos (TMDB e SMTP), o que isola essas integrações do restante do sistema.
+1. **Frontend:** segue o *App Router* do Next.js: as rotas públicas (login, cadastro e verificação de e-mail) ficam separadas das rotas protegidas, agrupadas em `(private)` (busca, página do filme, histórico, matches e perfil). A lógica de cada funcionalidade fica em `features`, e os elementos reutilizáveis, em `shared`.
+2.** Backend:**  o `AppModule` é o módulo raiz da aplicação e compõe os módulos de domínio (`PrismaModule`, `AuthModule`, `MoviesModule`, `RatingsModule`, `AffinityModule` e `ProfileModule`), seguindo o padrão de módulos do NestJS. Cada pacote representa um domínio de negócio e segue uma organização em camadas (por exemplo, no pacote `users`: controller, service, repository, entity e schemas de validação com Zod).
+O pacote `auth` utiliza os pacotes `users` e `mail` para cadastrar e verificar usuários e disponibiliza o `JwtAuthGuard` para proteger as rotas dos demais pacotes. O pacote `ratings` guarda as avaliações, e dele dependem `affinity` (cálculo dos matches) e `notifications` (recomendação de lançamentos por gênero, consultados via `movies`). Apenas `movies` e `mail` se comunicam com serviços externos (TMDB e SMTP), o que isola essas integrações do restante do sistema.
