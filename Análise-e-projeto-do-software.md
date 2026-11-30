@@ -41,39 +41,34 @@ O sistema foi dividido em módulos coesos tanto no front-end (apps/www) quanto n
 flowchart LR
     subgraph WWW ["Frontend (apps/www - Next.js App Router)"]
         direction TB
-        PUB["Rotas públicas<br/>/ (login), register, verify-email"]
-        PRIV["Rotas protegidas (private)<br/>busca, avaliações, histórico,<br/>matches, perfil, lançamentos"]
-        UI["Componentes de UI<br/>(design system + Storybook)"]
-        PUB --> UI
-        PRIV --> UI
+        PUB["app/ (rotas públicas)<br/>login, register, verify-email"]
+        PRIV["app/(private) (rotas protegidas)<br/>search, movies/[id], history,<br/>matches, profile"]
+        FEAT["features/<br/>módulos por funcionalidade"]
+        SHARED["shared/<br/>componentes e utilitários comuns"]
+        PUB --> FEAT
+        PRIV --> FEAT
+        FEAT --> SHARED
     end
 
     subgraph API ["Backend (apps/api - NestJS)"]
         direction TB
         AUTH["auth<br/>cadastro, login, JWT, /auth/me"]
-        USERS["users<br/>perfil do usuário"]
-        MOVIES["movies<br/>busca, filtros, detalhes (TMDB)"]
+        USERS["users<br/>users e profile (perfil)"]
+        MOVIES["movies<br/>busca, filtros, detalhes"]
         RATINGS["ratings<br/>avaliar, editar, apagar, histórico"]
         AFF["affinity<br/>afinidade e matches"]
         NOTIF["notifications<br/>lançamentos por gênero"]
         MAIL["mail<br/>e-mails transacionais"]
-        COMMON["common<br/>pipes, guards e utilitários"]
-        PRISMA["prisma<br/>PrismaService e migrations"]
+        COMMON["common<br/>pipes e utilitários"]
+        PRISMA["prisma<br/>acesso ao banco"]
 
         AUTH --> USERS
         AUTH --> MAIL
-        AUTH --> COMMON
-        RATINGS --> AUTH
-        USERS --> AUTH
         AFF --> RATINGS
-        AFF --> AUTH
         NOTIF --> RATINGS
         NOTIF --> MOVIES
-        NOTIF --> AUTH
-        MOVIES --> AUTH
         USERS --> PRISMA
         RATINGS --> PRISMA
-        AFF --> PRISMA
     end
 
     DB[("PostgreSQL 17")]
