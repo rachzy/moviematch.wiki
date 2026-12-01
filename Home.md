@@ -50,7 +50,7 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/53d609e0-7123-4354-a546-db0f888d073e" width="800" alt="Busca de filmes">
+  <img src="https://github.com/user-attachments/assets/bb12a03f-c410-4814-aab5-a36ef17811a5" width="800" alt="Busca de filmes por nome, ator ou diretor"/>
   <br>
   <em>Figura 4 - Busca de filmes por nome, ator ou diretor</em>
 </div>
@@ -58,7 +58,7 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/57946e79-45b0-4adc-b617-203dcf82ad20" width="800" alt="Resultado da busca de filmes">
+  <img src="https://github.com/user-attachments/assets/d475ac55-bfe0-46e5-8a5f-30e90c842885" width="800" alt="Resultado da busca de filmes"/>
   <br>
   <em>Figura 5 - Resultado da busca de filmes</em>
 </div>
@@ -66,15 +66,15 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/50725e7b-081c-45b8-add2-e33e93fe7cfe" width="800" alt="Avaliação de um filme com estrelas">
+  <img src="https://github.com/user-attachments/assets/055e2213-d9e2-4d75-9a27-0c5d24580c5e width="800" alt="Avaliação de um filme" />
   <br>
-  <em>Figura 6 - Avaliação de um filme com estrelas</em>
+  <em>Figura 6 - Avaliação de um filme</em>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/fac6b1cd-a01d-402a-bcba-63c8ae4fe1fb" width="800" alt="Histórico de avaliações">
+  <img src="https://github.com/user-attachments/assets/afa3162f-c218-4bcd-8507-dba3ff37c52e" width="800" alt="Histórico de avaliações" />
   <br>
   <em>Figura 7 - Histórico de avaliações</em>
 </div>
@@ -82,7 +82,7 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/2b615c7c-39fc-4531-b1ce-efa50e66b9e4" width="800" alt="Sugestões de pessoas com gostos parecidos">
+  <img src="https://github.com/user-attachments/assets/d667bdc1-d254-4f4d-b398-f77ae10e3f9e" width="800" alt="Sugestões de pessoas com gostos parecidos" />
   <br>
   <em>Figura 8 - Sugestões de pessoas com gostos parecidos</em>
 </div>
@@ -90,7 +90,7 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a38eab6a-08a5-4b48-b532-791a9dd453bd" width="800" alt="Tela de perfil">
+  <img src="https://github.com/user-attachments/assets/fc2dfbd2-a8f6-497b-ac03-de52557ec142" width="800" alt="Tela de perfil"/>
   <br>
   <em>Figura 9 - Tela de perfil</em>
 </div>
