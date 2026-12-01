@@ -66,7 +66,7 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 <br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/055e2213-d9e2-4d75-9a27-0c5d24580c5e width="800" alt="Avaliação de um filme" />
+  <img src="https://github.com/user-attachments/assets/055e2213-d9e2-4d75-9a27-0c5d24580c5e" width="800" alt="Avaliação de um filme" />
   <br>
   <em>Figura 6 - Avaliação de um filme</em>
 </div>
