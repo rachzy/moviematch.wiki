@@ -100,9 +100,9 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
 ### Versão mobile
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/225e1e8e-1e09-46bd-80de-20ec363322f9" width="280" alt="Versão mobile - tela 1">
+  <img src="https://github.com/user-attachments/assets/79d39aba-afd1-41b7-a957-8649c1644e01" width="280" alt="Versão mobile - tela 1"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/8809e6f0-50f8-4c0d-973b-881db9b6a6bc" width="280" alt="Versão mobile - tela 2">
+  <img src="https://github.com/user-attachments/assets/0a791359-9039-440b-bec3-b732df91f212" width="280" alt="Versão mobile - tela 2"/>
   <br>
   <em>Figuras 10 e 11 - Versão mobile</em>
 </div>
