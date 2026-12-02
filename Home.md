@@ -106,3 +106,14 @@ Fugindo dos clichês tradicionais do cinema (como claquetes e pipoca), o logotip
   <br>
   <em>Figuras 10 e 11 - Versão mobile</em>
 </div>
+
+# 🎬 Acesse a Aplicação em Produção
+
+*Clique no botão abaixo para testar o sistema de recomendação e avaliação de filmes diretamente no navegador.*
+
+<div align="center">
+
+[![Acessar MovieMatch](https://img.shields.io/badge/🎬_Acessar_MovieMatch-Online-38BDF8?style=for-the-badge&labelColor=0B1120)](https://moviematch.rachzy.com)
+
+</div>
+
